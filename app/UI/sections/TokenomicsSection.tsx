@@ -26,7 +26,7 @@ export const TokenomicsSection = () => {
     });
   };
   return (
-    <section id="tokenomics" className="min-h-screen bg-[url(/token_bg.png)] bg-cover bg-no-repeat bg-center relative pt-24 px-4 md:px-0">
+    <section id="tokenomics" className="min-h-screen bg-[url(/token_bg.png)] bg-cover bg-no-repeat bg-center relative pt-24 md:pb-0 pb-12 px-4 md:px-0">
       <div className="bg-primary/90 absolute inset-0 z-10 w-full h-full" />
       <div className="flex md:flex-row flex-col items-end justify-between container mx-auto">
         <div>

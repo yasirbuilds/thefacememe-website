@@ -3,13 +3,10 @@
 import clsx from "clsx";
 import Link from "next/link";
 import { Logo } from "../components/logo";
-import Image from "next/image";
 import { navigationLinks } from "@/data/navigationData";
 import { BiMenu } from "react-icons/bi";
 import { useState } from "react";
 import { GrClose } from "react-icons/gr";
-import { FaTelegram } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
 import { socialLinks } from "@/data/socialLinks";
 
 export const Header = () => {
@@ -23,7 +20,7 @@ export const Header = () => {
         "fixed top-0 left-0 right-0 flex justify-center w-full transition-transform duration-300 z-50"
       )}
     >
-      <div className="mt-3 container mx-3 pt-3 pb-1 px-2 xl:px-8 relative bg-white md:bg-transparent rounded-3xl md:rounded-none">
+      <div className="mt-3 container mx-3 pt-1 md:pt-0 pb-1 px-2 xl:px-8 relative bg-white md:bg-transparent rounded-3xl md:rounded-none [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] md:[box-shadow:none] border-b-[1px] md:border-0">
         <div className="flex items-center justify-between mx-auto">
           <Logo />
           <nav className="xl:flex items-center space-x-8 font-medium hidden text-base border md:bg-white [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] py-4 px-24 rounded-full">

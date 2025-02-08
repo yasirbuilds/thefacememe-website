@@ -11,9 +11,9 @@ export const HeroSection = () => {
         <div className="w-full md:w-[50%]">
           {" "}
           <h1 className="font-bold text-shadow text-[7rem] md:text-[10rem]">
-            <span className="text-4xl md:text-7xl">THE</span>
-            <span className="mx-6 md:mx-12">Face</span>
-            <span className="text-4xl md:text-7xl">Token</span>{" "}
+            <span className="text-3xl md:text-7xl">THE</span>
+            <span className="mx-4 md:mx-12">Face</span>
+            <span className="text-3xl md:text-7xl">Token</span>{" "}
           </h1>
           <p className="text-shadow text-3xl md:text-5xl -rotate-3">
             The face you make when you get rugged
