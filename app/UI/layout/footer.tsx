@@ -28,7 +28,7 @@ export const Footer = () => {
           <div className="flex items-end justify-between mt-8">
             <div className="flex items-center space-x-7 md:space-x-12">
               {socialLinks.map(({ id, href, icon: Icon }) => (
-                <Link key={id} href={href} className="text-black">
+                <Link key={id} href={href} className="text-black text-3xl md:text-4xl">
                   {Icon}
                 </Link>
               ))}
