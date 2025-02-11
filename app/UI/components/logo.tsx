@@ -1,10 +1,11 @@
-import Image from "next/image";
 import Link from "next/link";
-
 export const Logo = () => {
   return (
-    <Link href={"#"}>
-      <Image src="/logo_1.png" alt="logo" height={100} width={100} className="h-[50px] w-[50px] md:h-[90px] md:w-[90px]" />
+    <Link
+      href={"#"}
+      className="text-2xl md:text-5xl font-bold text-black md:text-white md:[text-shadow:_4px_0px_#000000,_4px_4px_0px_#000000]"
+    >
+      The Face
     </Link>
   );
 };
