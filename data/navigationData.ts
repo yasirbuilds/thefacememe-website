@@ -1,5 +1,7 @@
 export const navigationLinks = [
-  { label: "About", href: "#about" },
+  { label: "History", href: "#history" },
+  { label: "War Stories", href: "#war-stories" },
+  { label: "Fair Launch", href: "#fair-launch" },
   { label: "HOW TO BUY", href: "#how-to-buy" },
-  { label: "TOKENOMICS", href: "#tokenomics" },
+  { label: "MEMENOMICS", href: "#memenomics" },
 ];

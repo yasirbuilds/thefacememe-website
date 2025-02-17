@@ -1,8 +1,11 @@
 import Image from "next/image";
 
-export const AboutSection = () => {
+export const FairLaunch = () => {
   return (
-    <section id="about" className="min-h-screen flex md:flex-row flex-col items-start justify-center container mx-auto py-24 px-4 md:px-0">
+    <section
+      id="fair-launch"
+      className="min-h-screen flex md:flex-row flex-col items-center justify-center container mx-auto py-24 px-4 md:px-0"
+    >
       <div className="w-full md:w-1/2 h-full">
         <Image
           src="/rugpull_skate.png"
@@ -13,31 +16,25 @@ export const AboutSection = () => {
         />
       </div>
       <div className="w-full md:w-1/2">
-        <h2 className="text-black text-center bg-white [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] mt-12 text-5xl md:text-7xl rounded-full font-bold px-4 py-4">
-          About The Face Token
+        <h2 className="text-black text-center bg-white [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] mt-12 text-5xl md:text-6xl rounded-full font-bold px-4 py-4">
+          Fair Launch, No Rug, Just Vibes
         </h2>
         <div className="text-center flex flex-col space-y-5 text-2xl mt-12">
           <p>
-            Welcome to The Face Token—the face you make when the charts
-            nosedive, the dev ghosts, and your bags hit negative vibes. While
-            everyone else in crypto is out here flexing their “next big thing,”
-            we’re busy immortalizing that split-second horror of realizing you
-            just got rugged. But instead of crying into our empty wallets, we
-            made it a token. Because if you can’t beat the grift, you might as
-            well meme it.
+            The Face is more than just a token—it’s a cultural statement. In the
+            wild world of crypto, the only way forward is to laugh, meme harder,
+            and keep pushing. We’ve been rugged, scammed, and rekt, but we’re
+            still here—stronger, wiser, and a whole lot funnier.
           </p>
           <p>
-            From the ashes of bad trades and worse decisions, The Face rose like
-            a phoenix—if that phoenix was broke, confused, and holding the
-            world’s heaviest bags. Now, you can’t scroll through CT (Crypto
-            Twitter for you normies) without seeing that face. It’s on your
-            feed. It’s on your mind. It’s in your portfolio.
-          </p>
-          <p>
-            And guess what? This isn’t just a meme—it’s the meme. The ultimate
-            expression of crypto’s glorious, chaotic soul. You didn’t lose
-            everything, you just bought into The Face experience. You’re
-            welcome.
+            We’ve seen countless launches on Pump Fun crash to zero within
+            hours, thanks to snipers hoarding supply just to dump and run.
+            Instead of repeating history, we’re doing things differently. Our
+            community has chosen Meteora as the launch platform, leveraging
+            Alpha Vaults to prevent early-stage sniping—the number one cause of
+            instant dumps in Pump Fun projects. This isn’t just another degen
+            gamble; it’s a launch designed to be fair, sustainable, and actually
+            fun.
           </p>
         </div>
       </div>

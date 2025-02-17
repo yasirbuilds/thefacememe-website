@@ -26,7 +26,10 @@ export const TokenomicsSection = () => {
     });
   };
   return (
-    <section id="tokenomics" className="min-h-screen bg-[url(/token_bg.png)] bg-cover bg-no-repeat bg-center relative pt-24 md:pb-0 pb-12 px-4 md:px-0">
+    <section
+      id="memenomics"
+      className="min-h-screen bg-[url(/token_bg.png)] bg-cover bg-no-repeat bg-center relative pt-24 md:pb-0 pb-12 px-4 md:px-0"
+    >
       <div className="bg-primary/90 absolute inset-0 z-10 w-full h-full" />
       <div className="flex md:flex-row flex-col items-end justify-between container mx-auto">
         <div>
@@ -39,9 +42,15 @@ export const TokenomicsSection = () => {
           />
         </div>
         <div className="w-full md:w-[50%] relative z-10 md:mt-24">
-          <h2 className="text-white text-shadow text-center text-7xl mb-12">
-            Tokenomics
+          <h2 className="text-white text-shadow text-center text-6xl">
+            Transparent MEMENOMICS—No Hidden Agendas
           </h2>
+          <p className="text-center text-xl my-7">
+            We’re tired of early buyers sniping tokens and teams being
+            dishonest. If a project wants to grow, the team needs tokens—but
+            instead of bundling and hiding them like most meme launches last
+            year, we’re putting everything out in the open.
+          </p>
           <div className="flex items-center space-x-5">
             <div className="z-10 w-full mx-auto flex flex-row items-center gap-4 bg-white rounded-xl px-4 py-2 border-2 border-[#fea200] transition-all group">
               <div className="flex items-center gap-4 w-full min-w-0">
@@ -66,22 +75,35 @@ export const TokenomicsSection = () => {
           </div>
           <div className="grid md:grid-cols-2 gap-8 mt-4 text-center text-3xl text-white">
             <div className="bg-[#fea200] [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] rounded-xl px-6 py-3">
-              <h3 className="mb-4">Total Supply</h3>
-              <span className="text-5xl font-bold">1 Billion</span>
+              <h3 className="mb-4">Total Supply Held</h3>
+              <span className="text-5xl font-bold">70%</span>
             </div>
             <div className="bg-[#fea200] [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] rounded-xl px-6 py-3">
-              <h3 className="mb-4">LP Burned</h3>
-              <span className="text-5xl font-bold">100%</span>
+              <h3 className="mb-4">Locked for 100 Years</h3>
+              <span className="text-5xl font-bold">50%</span>
             </div>
             <div className="bg-[#fea200] [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] rounded-xl px-6 py-3">
-              <h3 className="mb-4">Team Tokens</h3>
-              <span className="text-5xl font-bold">0%</span>
+              <h3 className="mb-4">Team Tokens Locked</h3>
+              <span className="text-5xl font-bold">20%</span>
             </div>
             <div className="bg-[#fea200] [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] rounded-xl px-6 py-3">
-              <h3 className="mb-4">Taxes</h3>
-              <span className="text-5xl font-bold">0%</span>
+              <h3 className="mb-4">Vesting Period</h3>
+              <span className="text-5xl font-bold">20 Months</span>
             </div>
           </div>
+          <p className="text-center text-xl my-7">
+            All these wallets will be public after launch.
+          </p>
+          <p className="text-center text-xl my-7">
+            And the rest of the supply? The community bought on Meteora Alpha
+            Vault designed to avoid snipers, ensuring a fair distribution
+            between the early community. After that, DLMM liquidity was created
+            for the long-term stability of the token.
+          </p>
+          <p className="text-center text-xl my-7">
+            We’re building with full transparency—because memes should be fun,
+            not shady. 🚀
+          </p>
         </div>
       </div>
     </section>
