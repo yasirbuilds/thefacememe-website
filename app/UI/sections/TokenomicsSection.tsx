@@ -83,7 +83,7 @@ export const TokenomicsSection = () => {
               <span className="text-5xl font-bold">50%</span>
             </div>
             <div className="bg-[#fea200] [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] rounded-xl px-6 py-3">
-              <h3 className="mb-4">Team Tokens Locked</h3>
+              <h3 className="mb-4">Face Growth Tokens</h3>
               <span className="text-5xl font-bold">20%</span>
             </div>
             <div className="bg-[#fea200] [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] rounded-xl px-6 py-3">
