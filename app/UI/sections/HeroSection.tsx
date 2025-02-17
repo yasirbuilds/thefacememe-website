@@ -15,12 +15,16 @@ export const HeroSection = () => {
             <span className="mx-4 md:mx-12">Face</span>
             <span className="text-3xl md:text-7xl">Token</span>{" "}
           </h1>
-          <p className="text-shadow text-3xl md:text-5xl -rotate-3">
+          <p className="text-shadow text-3xl md:text-5xl -rotate-3 mb-12">
             The face you make when you get rugged
           </p>
-          <button className="text-black bg-white [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] mt-12 text-3xl rounded-full font-bold px-4 py-4 relative">
+          <Link
+            href={"https://t.me/theface_wtf"}
+            target="_blank"
+            className="text-black bg-white [box-shadow:0_5px_0_0_#000000,0_9px_0_0_#33343641] border-b-[1px] text-3xl rounded-full font-bold px-4 py-4 relative"
+          >
             Buy $FACE
-          </button>
+          </Link>
         </div>
       </div>
 
